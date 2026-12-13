@@ -1,8 +1,0 @@
-{
-  "name": "safe-changes",
-  "version": "1.0.0",
-  "description": "Changing a live codebase safely: explicit approval before any change, pull requests only, the smallest and simplest change, plain maintainable code, meaningful names and reuse",
-  "author": { "name": "mohammadreza-zr" },
-  "repository": "https://github.com/mohammadreza-zr/claude-skills",
-  "license": "MIT"
-}

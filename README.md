@@ -8,7 +8,7 @@ Claude Code skills by [mohammadreza-zr](https://github.com/mohammadreza-zr), pub
 /plugin marketplace add mohammadreza-zr/claude-skills
 /plugin install react-conventions@mohammadreza-skills
 /plugin install one-source-of-truth@mohammadreza-skills
-/plugin install safe-changes@mohammadreza-skills
+/plugin install node-conventions@mohammadreza-skills
 ```
 
 Update later with `/plugin marketplace update mohammadreza-skills`.
@@ -38,24 +38,24 @@ Stack-agnostic rules for backend, frontend and admin code, plus an audit:
 - One entity, one type: every type, enum, constant and helper has one home; everything else derives from it
 - One name end to end: the database column, entity, API key, frontend type and form field share one name, with no renaming or case-conversion layer
 - No code comments (tool directives only)
-- Clean-code rules for names, functions, values, errors and structure
+- Clean code, following the rules in `node-conventions`
 - A step-by-step audit with search commands, a report format and a fix order
 
 It triggers when Claude writes, reviews, refactors or audits code, or when you ask it to find duplication or align names between backend and frontend.
 
-### safe-changes
+### node-conventions
 
-Workflow and code principles for a codebase with real users, written with
-Node.js backends in mind but stack-agnostic:
+House rules for Node.js backend code (Express, scripts, workers):
 
-- Nothing changes without the user's explicit approval of an exact plan
-- Pull requests only: never a push to `master`/`main`, never a self-merge
-- The smallest, simplest change; plain code a developer can maintain without AI tools
-- Meaningful names, reuse of what exists, no needless layers or dependencies
-- Ask instead of guessing; find code through an index (graphify) first; verify and report honestly
+- Clean code, with the full rules in one place (`references/clean-code.md`) that the other skills link to
+- Everything in its simplest form, and the smallest change that solves the task
+- Plain code a developer can maintain without AI tools; no needless layers or dependencies
+- Meaningful, exact names; reuse what exists instead of duplicating
+- One-way layering (`routes → controllers → services → models`), thin controllers, pure business logic
+- Ask instead of guessing; find code through graphify first
+- Nothing changes without the user's approval of an exact plan; delivery only through a pull request, never a push to `master`/`main`
 
-It triggers when Claude writes, changes, reviews or delivers code. Its clean-code
-details point to `one-source-of-truth` rather than repeating them.
+It triggers when Claude writes, changes, reviews or delivers Node.js code.
 
 ## License
 

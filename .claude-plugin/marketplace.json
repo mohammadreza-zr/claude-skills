@@ -15,9 +15,9 @@
       "description": "One entity, one type, one name end to end: no duplicated types, no mapping layers, no code comments, clean code, and an audit procedure"
     },
     {
-      "name": "safe-changes",
-      "source": "./plugins/safe-changes",
-      "description": "Changing a live codebase safely: approval before any change, pull requests only, smallest and simplest change, plain code, meaningful names, reuse"
+      "name": "node-conventions",
+      "source": "./plugins/node-conventions",
+      "description": "Node.js house rules: clean code, simplest form, smallest change, plain maintainable code, meaningful names, reuse, approval-then-PR workflow"
     }
   ]
 }

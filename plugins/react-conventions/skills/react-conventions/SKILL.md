@@ -57,32 +57,10 @@ user instead of silently picking one.
 
 ## Finding code
 
-Don't list directories or read whole files to find things. Ask a
-categorised, described index first, and open only the lines it points to.
-Use the first source that exists, in this order:
-
-1. **graphify** — when `graphify-out/graph.json` exists:
-   - `graphify query "<question>"` returns the relevant nodes with file, line
-     and community (the group a file belongs to). Narrow the question or
-     raise `--budget` when the output says it was truncated.
-   - `graphify explain "<Symbol>"` shows one node and its neighbours (who
-     uses a component, what a hook depends on).
-   - `graphify path "<A>" "<B>"` shows how two modules connect, for example
-     to check a layering violation.
-   - `graphify-out/wiki/index.md` is for browsing by area.
-     `GRAPH_REPORT.md` is only for an architecture-wide review.
-   - After changing code, run `graphify update .` so the next lookup is
-     current.
-2. **The project's own indexes**: the component catalog, `docs/` pages, and
-   module `index.ts` barrels (which list what a module exports).
-3. **A RAG or semantic-search tool** (an MCP server or a CLI), when the project
-   has one configured and the question is conceptual rather than a symbol name.
-4. **Targeted search** (`grep`/`rg` for an exact symbol or string), only
-   after the index has narrowed the area. Then read the specific range with
-   offsets, not the whole file.
-
-If none of 1–3 exists and the task spans much of the codebase, suggest
-setting up graphify (`/graphify`) instead of scanning everything.
+Follow *Finding code* in the `node-conventions` skill: graphify first, then the
+project's own indexes, then semantic search, then targeted search. In a React
+project the project's own indexes are the component catalog, the `docs/`
+pages, and module `index.ts` barrels (which list what a module exports).
 
 ## Workflow
 

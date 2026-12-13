@@ -1,0 +1,8 @@
+{
+  "name": "node-conventions",
+  "version": "1.0.0",
+  "description": "Node.js house rules: clean code, the simplest form, the smallest change, plain code maintainable without AI, meaningful names, reuse instead of duplication, one-way layering, and an approval-then-pull-request workflow",
+  "author": { "name": "mohammadreza-zr" },
+  "repository": "https://github.com/mohammadreza-zr/claude-skills",
+  "license": "MIT"
+}
