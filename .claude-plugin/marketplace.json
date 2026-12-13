@@ -13,6 +13,11 @@
       "name": "one-source-of-truth",
       "source": "./plugins/one-source-of-truth",
       "description": "One entity, one type, one name end to end: no duplicated types, no mapping layers, no code comments, clean code, and an audit procedure"
+    },
+    {
+      "name": "node-conventions",
+      "source": "./plugins/node-conventions",
+      "description": "Node.js house rules: clean code, simplest form, smallest change, plain maintainable code, meaningful names, reuse, approval-then-PR workflow"
     }
   ]
 }

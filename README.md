@@ -8,6 +8,7 @@ Claude Code skills by [mohammadreza-zr](https://github.com/mohammadreza-zr), pub
 /plugin marketplace add mohammadreza-zr/claude-skills
 /plugin install react-conventions@mohammadreza-skills
 /plugin install one-source-of-truth@mohammadreza-skills
+/plugin install node-conventions@mohammadreza-skills
 ```
 
 Update later with `/plugin marketplace update mohammadreza-skills`.
@@ -37,10 +38,24 @@ Stack-agnostic rules for backend, frontend and admin code, plus an audit:
 - One entity, one type: every type, enum, constant and helper has one home; everything else derives from it
 - One name end to end: the database column, entity, API key, frontend type and form field share one name, with no renaming or case-conversion layer
 - No code comments (tool directives only)
-- Clean-code rules for names, functions, values, errors and structure
+- Clean code, following the rules in `node-conventions`
 - A step-by-step audit with search commands, a report format and a fix order
 
 It triggers when Claude writes, reviews, refactors or audits code, or when you ask it to find duplication or align names between backend and frontend.
+
+### node-conventions
+
+House rules for Node.js backend code (Express, scripts, workers):
+
+- Clean code, with the full rules in one place (`references/clean-code.md`) that the other skills link to
+- Everything in its simplest form, and the smallest change that solves the task
+- Plain code a developer can maintain without AI tools; no needless layers or dependencies
+- Meaningful, exact names; reuse what exists instead of duplicating
+- One-way layering (`routes → controllers → services → models`), thin controllers, pure business logic
+- Ask instead of guessing; find code through graphify first
+- Nothing changes without the user's approval of an exact plan; delivery only through a pull request, never a push to `master`/`main`
+
+It triggers when Claude writes, changes, reviews or delivers Node.js code.
 
 ## License
 

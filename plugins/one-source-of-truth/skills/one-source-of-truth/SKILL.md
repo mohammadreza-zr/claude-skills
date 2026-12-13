@@ -39,7 +39,9 @@ tell the user about the conflict instead of silently picking one.
    to `docs/`, a commit message or a test name.
 4. **Clean code.** Small single-purpose functions, intention-revealing names,
    early returns, no dead code, no magic values, one way to do each thing.
-   Details: `references/clean-code.md`.
+   Details: the `node-conventions` skill, `references/clean-code.md` (the
+   single home of the clean-code rules; the no-comments rule above still
+   applies wherever this skill is used).
 
 ## Workflow when writing code
 
@@ -70,5 +72,4 @@ sets (data-loss risks first).
 |---|---|
 | Canonical types, deriving variants, enums/constants, cross-repo contracts | `references/types-and-entities.md` |
 | Identical names DB → API → UI, what may and may not be transformed, safe renames | `references/naming-and-data-flow.md` |
-| Naming, functions, errors, files, dead code, comments | `references/clean-code.md` |
 | Step-by-step audit, search commands, report format, fix order | `references/audit.md` |
